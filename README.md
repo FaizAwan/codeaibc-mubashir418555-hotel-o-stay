@@ -1,2 +1,5 @@
-# codeaibc-mubashir418555-hotel-o-stay
-hotel-o-stay by Mubashir khan
+# hotel-o-stay
+
+Built by **Mubashir khan** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/mubashir418555/hotel-o-stay/
